@@ -125,8 +125,7 @@ SahooShuvranshu.github.io/
 ├── assets/education/            # Local logos & banners for orgs, internships & schools
 ├── media/
 │   ├── education/education.json # Experience & academic dataset
-│   ├── projects/                # projects.json + repo banners/SVGs
-│   └── awards/awards.json       # Honors dataset
+│   └── projects/                # projects.json + repo banners/SVGs
 ├── about/                       # /about/
 ├── skills/                      # /skills/
 ├── education/                   # /education/ (Experience tab)
