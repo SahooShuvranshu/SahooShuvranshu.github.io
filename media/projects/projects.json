@@ -1,6 +1,127 @@
 {
   "projects": [
     {
+      "title": "Crystal Heimdall 2.0",
+      "description": "Real-time uptime & synthetic telemetry deck built by Crystal Studio Labs. Features HTTP/TCP/SSL/cron probers, HMAC-SHA256 signed heartbeats, 6-cell TOTP login, hourly P95 latency heatmap, W3C Web Push alerts, RSS feed, and dynamic SVG badges.",
+      "category": "WEB_APPLICATION",
+      "bannerImage": "media/projects/crystal-heimdall.jpg",
+      "status": "active",
+      "year": "2026",
+      "sourceCode": "https://github.com/Crystal-Studio-Labs/Crystal-Heimdall",
+      "liveDemo": "https://crystal-heimdall.vercel.app",
+      "techStack": ["TypeScript", "React", "Express", "Turso", "SSE", "Web Push"]
+    },
+    {
+      "title": "Music Status Banner",
+      "description": "Free, keyless, server-rendered Liquid Glassmorphism SVG music status banners for GitHub READMEs and personal websites. Supports ListenBrainz, Spotify, and Last.fm with Cover Art Archive, iTunes/Deezer fallback, dominant color extraction, and zero client JS.",
+      "category": "API_SERVICE",
+      "bannerImage": "media/projects/music-status-banner.png",
+      "status": "active",
+      "year": "2026",
+      "sourceCode": "https://github.com/SahooShuvranshu/Music-Status-Banner",
+      "liveDemo": "https://music-status-banner.vercel.app/about",
+      "techStack": ["Python", "Flask", "SVG", "Pillow", "Vercel", "ListenBrainz"]
+    },
+    {
+      "title": "Kitten-TTS 2 Studio",
+      "description": "Industrial local speech synthesis and zero-shot voice cloning studio powered by Kitten-TTS 2 (1.7B ternary SLM). Dynamic GPU acceleration with automatic CPU AVX2 fallback within an 8 GB RAM envelope, 24 kHz PCM WAV pipeline, and brutalist audio console.",
+      "category": "API_SERVICE",
+      "bannerImage": "media/projects/kittentts-studio.webp",
+      "status": "active",
+      "year": "2026",
+      "sourceCode": "https://github.com/SahooShuvranshu/KittenTTS-Studio",
+      "liveDemo": "https://sahooshuvranshu.github.io/KittenTTS-Studio",
+      "techStack": ["Python", "KittenML", "FFmpeg", "Pytest", "HTML/CSS"]
+    },
+    {
+      "title": "KrishiSetu AI",
+      "description": "100% offline crop pathologist powered by quantized MobileNetV3 TensorFlow.js inference diagnosing 28 crop diseases in-browser with OPFS weight storage and multilingual Odia/Hindi/English voice UX.",
+      "category": "WEB_APPLICATION",
+      "bannerImage": "media/projects/krishisetu-ai.jpg",
+      "status": "active",
+      "year": "2026",
+      "sourceCode": "https://github.com/SahooShuvranshu/KrishiSetu-AI",
+      "liveDemo": "",
+      "techStack": ["React", "TensorFlow.js", "Keras", "OPFS", "Web Speech API"]
+    },
+    {
+      "title": "UniRoll",
+      "description": "Zero-build, offline-first universal attendance register PWA by Crystal Studio Labs. Features flexible roll ranges, Black/White/Auto themes, Ctrl+K command palette, multi-class presets, daily history, shareable ?cfg= links, and local PNG/PDF exports.",
+      "category": "WEB_APPLICATION",
+      "bannerImage": "media/projects/uniroll.png",
+      "status": "active",
+      "year": "2026",
+      "sourceCode": "https://github.com/Crystal-Studio-Labs/UniRoll",
+      "liveDemo": "https://uniroll.vercel.app/",
+      "techStack": ["JavaScript", "PWA", "Service Worker", "CSS3", "Vercel"]
+    },
+    {
+      "title": "Campus Relay",
+      "description": "Resilient campus operating layer engineered for BPUT Hackathon 2026. Includes 8-role RBAC, local-first IndexedDB offline outbox, cryptographic HMAC QR gate passes, notice studio, and grievance workflows.",
+      "category": "WEB_APPLICATION",
+      "bannerImage": "media/projects/campus-relay.png",
+      "status": "active",
+      "year": "2026",
+      "sourceCode": "https://github.com/Crystal-Studio-Labs/Campus-Relay",
+      "liveDemo": "",
+      "techStack": ["FastAPI", "Python", "PostgreSQL", "React", "TypeScript", "PWA"]
+    },
+    {
+      "title": "InkMD",
+      "description": "Cross-platform Markdown note-taking studio by Crystal Studio Labs with offline-first local vault storage, clean distraction-free editor, and Google Drive background sync.",
+      "category": "UTILITY",
+      "bannerImage": "media/projects/inkmd.png",
+      "status": "active",
+      "year": "2026",
+      "sourceCode": "https://github.com/Crystal-Studio-Labs/InkMD",
+      "liveDemo": "",
+      "techStack": ["Flutter", "Dart", "Markdown", "Google Drive API"]
+    },
+    {
+      "title": "GitCraft",
+      "description": "Open-source GitHub SVG cards & profile showcase engine by Crystal Studio Labs featuring real GitHub GraphQL/REST telemetry, custom skins, and animated section generators.",
+      "category": "API_SERVICE",
+      "bannerImage": "media/projects/gitcraft.svg",
+      "status": "active",
+      "year": "2026",
+      "sourceCode": "https://github.com/Crystal-Studio-Labs/GitCraft",
+      "liveDemo": "",
+      "techStack": ["TypeScript", "GitHub API", "SVG", "Next.js"]
+    },
+    {
+      "title": "Argus",
+      "description": "Open-source monitoring and developer engineering project built under Crystal Studio Labs.",
+      "category": "UTILITY",
+      "bannerImage": "media/projects/ai-pipeline.svg",
+      "status": "active",
+      "year": "2026",
+      "sourceCode": "https://github.com/Crystal-Studio-Labs/Argus",
+      "liveDemo": "",
+      "techStack": ["Crystal Studio Labs", "Open Source"]
+    },
+    {
+      "title": "Crystal Money Manager",
+      "description": "Cross-platform personal finance app built with Flutter and Drift SQLite. Continuous monthly carry-over, Realbyte minimalist dark UI, biometric/PIN lock with FLAG_SECURE privacy mask, native Android 2x1 & 4x1 AppWidgets, and multi-sheet Excel export.",
+      "category": "UTILITY",
+      "bannerImage": "media/projects/placeholder.svg",
+      "status": "active",
+      "year": "2026",
+      "sourceCode": "https://github.com/SahooShuvranshu",
+      "liveDemo": "",
+      "techStack": ["Flutter", "Dart", "Riverpod", "Drift SQLite", "Android"]
+    },
+    {
+      "title": "KillSwitch.swf",
+      "description": "60 FPS HTML5 Canvas martial arts stickman fighting game framed in classic Macromedia Flash player chrome. Features a 2-bone IK solver, 8 fighting archetypes, Web Audio synthesis, and a real-time local Gemma adaptive combat memory loop.",
+      "category": "WEB_APPLICATION",
+      "bannerImage": "media/projects/ai-pipeline.svg",
+      "status": "active",
+      "year": "2026",
+      "sourceCode": "https://github.com/SahooShuvranshu",
+      "liveDemo": "",
+      "techStack": ["HTML5 Canvas", "JavaScript", "Gemma LLM", "Web Audio"]
+    },
+    {
       "title": "Youth Times",
       "description": "Youth Times is a student-led online newspaper platform that empowers young writers to share campus stories, opinions, and news. Built with Flask, HTML/CSS, and flexible database support.",
       "category": "WEB_APPLICATION",
@@ -12,37 +133,15 @@
       "techStack": ["Flask", "HTML/CSS", "Python", "Database"]
     },
     {
-      "title": "Spotify Live Banner",
-      "description": "A real-time, customizable Python/Flask web service that displays the current Spotify song you are listening to as a banner image, perfect for GitHub profile READMEs.",
-      "category": "API_SERVICE",
-      "bannerImage": "media/projects/spotify-banner.svg",
-      "status": "active",
-      "year": "2024",
-      "sourceCode": "https://github.com/SahooShuvranshu/Spotify-Live-Banner",
-      "liveDemo": "https://spotify-live-banner.vercel.app/?scan=true",
-      "techStack": ["Python", "Flask", "Spotify API", "Vercel"]
-    },
-    {
       "title": "Spotify Refresh Token Generator",
       "description": "A simple, self-hostable Flask app to get Spotify Refresh Tokens for your website, bot, or other projects. Handles the auth flow for you.",
       "category": "UTILITY",
-      "bannerImage": "media/projects/spotify-token.svg",
+      "bannerImage": "media/projects/spotify-token-generator.png",
       "status": "active",
       "year": "2024",
       "sourceCode": "https://github.com/SahooShuvranshu/Spotify-Refresh-Token-Generator",
       "liveDemo": "https://spotify-refresh-token-generator.onrender.com/",
       "techStack": ["Python", "Flask", "OAuth", "Spotify API"]
-    },
-    {
-      "title": "Next-Gen AI & Data Science Pipeline",
-      "description": "Architecting high-performance end-to-end Machine Learning pipelines, interactive exploratory data analysis dashboards, and autonomous agentic workflows using Python, Pandas, and LLMs.",
-      "category": "API_SERVICE",
-      "bannerImage": "media/projects/ai-pipeline.svg",
-      "status": "in_progress",
-      "year": "2026",
-      "sourceCode": "https://github.com/SahooShuvranshu",
-      "liveDemo": "",
-      "techStack": ["Python", "Scikit-Learn", "Pandas", "LLMs", "RAG"]
     }
   ]
 }

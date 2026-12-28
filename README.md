@@ -1,7 +1,11 @@
 <div align="center">
 
-# 🎮 Shuvranshu Sekhar Sahoo - Portfolio
+# 🎮 Shuvransu Sekhar Sahoo - Portfolio
 ### *Data Scientist • Machine Learning Practitioner • AI Enthusiast*
+
+![Profile Views](https://count.getloli.com/@SahooShuvranshu?name=SahooShuvranshu&theme=moebooru&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto)
+
+<br>
 
 [![Website](https://img.shields.io/website?url=https%3A%2F%2Fsahooshuvranshu.is-a.dev&up_message=online&down_message=offline&style=for-the-badge&logo=vercel&logoColor=white&label=Portfolio)](https://sahooshuvranshu.is-a.dev/)
 [![GitHub Pages](https://img.shields.io/badge/Hosted%20on-GitHub%20Pages-222222?style=for-the-badge&logo=github&logoColor=white)](https://pages.github.com/)
@@ -226,9 +230,9 @@ Contributions, bug reports, and ideas are welcome! Please review [CONTRIBUTING.m
 - 🔗 **Socials Tree**: [sahooshuvranshu.is-a.dev/socials/](https://sahooshuvranshu.is-a.dev/socials/)
 - 📝 **Technical Blog**: [sahooshuvranshu.is-a.dev/blog/](https://sahooshuvranshu.is-a.dev/blog/)
 - 🐙 **GitHub**: [@SahooShuvranshu](https://github.com/SahooShuvranshu)
-- 💼 **LinkedIn**: [Shuvranshu Sekhar Sahoo](https://www.linkedin.com/in/shuvranshu-sekhar-sahoo-931396207)
-- 💬 **Discord**: `Shuvranshu Sekhar Sahoo#2801` (ID: `879695880528216075`)
-- 📧 **Email**: [sahooshuvranshusekhar@gmail.com](mailto:sahooshuvranshusekhar@gmail.com)
+- 💼 **LinkedIn**: [Shuvransu Sekhar Sahoo](https://www.linkedin.com/in/shuvranshu-sekhar-sahoo-931396207)
+- 💬 **Discord**: `Shuvransu Sekhar Sahoo#2801` (ID: `879695880528216075`)
+- 📧 **Email**: [contact@sahooshuvranshu.is-a.dev](mailto:contact@sahooshuvranshu.is-a.dev)
 
 ---
 
@@ -239,5 +243,5 @@ Distributed under the **MIT License**. See [LICENSE](LICENSE) for full licensing
 ---
 
 <div align="center">
-  <sub>Made with 💜, ☕, and Data by <b>Shuvranshu Sekhar Sahoo</b> • © 2026 All Rights Reserved</sub>
+  <sub>Made with 💜, ☕, and Data by <b>Shuvransu Sekhar Sahoo</b> • © 2026 All Rights Reserved</sub>
 </div>

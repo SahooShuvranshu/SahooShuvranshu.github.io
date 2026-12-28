@@ -11,7 +11,7 @@
     <meta name="description"
         content="Official portfolio of Shuvransu Sekhar Sahoo - Data Scientist, Machine Learning Practitioner, and Python Developer. Explore predictive analytics, ML pipelines, retro Discord portfolio, and AI projects.">
     <meta name="keywords"
-        content="Shuvransu Sekhar Sahoo, Shuvranshu Sekhar Sahoo, Data Scientist, Machine Learning, Python, Data Analytics, Scikit-Learn, Pandas, Artificial Intelligence, Portfolio, Retro Discord Theme">
+        content="Shuvransu Sekhar Sahoo, Shuvransu Sekhar Sahoo, Data Scientist, Machine Learning, Python, Data Analytics, Scikit-Learn, Pandas, Artificial Intelligence, Portfolio, Retro Discord Theme">
     <meta name="author" content="Shuvransu Sekhar Sahoo">
     <meta name="robots" content="index, follow">
     <meta name="language" content="English">
@@ -38,8 +38,8 @@
 
     <link rel="icon" type="image/x-icon" href="https://avatars.githubusercontent.com/u/70892515?v=4">
     <link rel="apple-touch-icon" sizes="180x180"
-        href="https://cdn.discordapp.com/attachments/your-attachment-id/apple-touch-icon.png">
-    <link rel="stylesheet" href="css/discord-retro.css">
+        href="https://avatars.githubusercontent.com/u/70892515?v=4">
+    <link rel="stylesheet" href="css/discord-retro.css?v=4">
 
     <style>
         /* About Page Specific Styles */
@@ -231,65 +231,71 @@
 
 <body class="discord-main-body">
     <!-- Discord UI Portfolio -->
-    <div class="discord-container">
+    <div class="discord-container has-portfolio-header">
         <!-- Banner -->
         <div class="discord-banner"></div>
 
+        <!-- Retro Header Bar (fetched from blog/index.html style) -->
+        <div class="portfolio-header">
+            <div class="portfolio-header-left">
+                <span>👾</span>
+                <span>PROFILE OVERVIEW</span>
+            </div>
+            <div class="portfolio-header-right">
+                <a href="https://sahooshuvranshu.is-a.dev/blog/" class="discord-blog-btn" title="View Blog">Blog</a>
+                <a href="socials/" class="discord-social-tree-btn" title="My Socials">Socials</a>
+            </div>
+        </div>
+
         <!-- Profile Section -->
         <div class="discord-profile">
-            <div class="discord-buttons-container">
-                <a href="socials/" class="discord-social-tree-btn" title="My Socials">Socials</a>
-                <a href="https://sahooshuvranshu.is-a.dev/blog/" class="discord-blog-btn" title="View Blog">Blog</a>
-                <a href="contact/" class="discord-contact-btn" title="Contact Me">Contact</a>
-            </div>
 
-            <!-- Avatar -->
-            <img src="https://avatars.githubusercontent.com/u/70892515?v=4" alt="Profile Avatar" class="discord-avatar">
-
-            <!-- Username -->
-            <div class="discord-username">
-                Shuvransu Sekhar Sahoo<span class="discord-discriminator">#2801</span>
-                <div class="discord-verified-badge-animated" title="Verified Account">
-                    <img src="images/badges/Verified.svg"
-                        alt="Verified" style="width: 100%; height: 100%; display: block;">
+            <!-- Avatar + Balanced Identity Column (Zero Dead Space) -->
+            <div class="discord-avatar-row">
+                <div class="discord-avatar-wrap">
+                    <img src="https://avatars.githubusercontent.com/u/70892515?v=4" alt="Profile Avatar" class="discord-avatar">
+                    <span class="discord-status-dot" title="Online"></span>
                 </div>
-            </div>
-
-            <!-- Badges -->
-            <div class="discord-badges">
-                <!-- Discord Nitro Badge -->
-                <div class="discord-badge discord-badge-nitro" title="Discord Nitro">
-                    <img src="images/badges/discordnitro.svg" width="22" height="22" alt="Nitro">
-                </div>
-
-                <!-- HypeSquad Balance Badge -->
-                <div class="discord-badge discord-badge-hypesquad" title="HypeSquad Balance">
-                    <img src="images/badges/hypesquadbalance.svg" width="22" height="22" alt="HypeSquad Balance">
-                </div>
-
-                <!-- Active Developer Badge -->
-                <div class="discord-badge discord-badge-active-dev" title="Active Developer">
-                    <img src="images/badges/activedeveloper.svg" width="22" height="22" alt="Active Developer">
-                </div>
-
-                <!-- Early Supporter Badge -->
-                <div class="discord-badge discord-badge-early-supporter" title="Early Supporter">
-                    <img src="images/badges/discordearlysupporter.svg" width="22" height="22" alt="Early Supporter">
-                </div>
-
-                <!-- Bug Hunter Tier 1 Badge -->
-                <div class="discord-badge discord-badge-bug-hunter" title="Discord Bug Hunter (Tier 1)">
-                    <img src="images/badges/discordbughunter1.svg" width="22" height="22" alt="Bug Hunter Tier 1">
-                </div>
-
-                <!-- Completed a Quest Badge -->
-                <div class="discord-badge discord-badge-quest" title="Completed a Quest">
-                    <img src="images/badges/quest.png" width="22" height="22" alt="Completed a Quest">
-                </div>
-
-                <!-- Orbs Apprentice Badge -->
-                <div class="discord-badge discord-badge-orbs" title="Orbs Apprentice">
-                    <img src="images/badges/orb.svg" width="22" height="22" alt="Orbs Apprentice">
+                <div class="discord-identity-col">
+                    <div class="discord-status-bubble" title="Custom Status">
+                        💭 Building AI tools on Linux
+                    </div>
+                    <!-- Username (click discriminator to copy Discord ID) -->
+                    <div class="discord-username">
+                        <span>Shuvransu Sekhar Sahoo</span>
+                        <span style="display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;">
+                            <span class="discord-discriminator discord-copy-handle" id="copyDiscordTag" title="Click to copy Discord tag">#2801</span>
+                            <div class="discord-verified-badge-animated" title="Verified Account">
+                                <img src="images/badges/Verified.svg"
+                                    alt="Verified" style="width: 100%; height: 100%; display: block;">
+                            </div>
+                        </span>
+                        <span class="discord-copy-toast" id="copyToast">COPIED!</span>
+                    </div>
+                    <!-- Badges -->
+                    <div class="discord-badges">
+                        <div class="discord-badge discord-badge-nitro" title="Discord Nitro">
+                            <img src="images/badges/discordnitro.svg" width="22" height="22" alt="Nitro">
+                        </div>
+                        <div class="discord-badge discord-badge-hypesquad" title="HypeSquad Balance">
+                            <img src="images/badges/hypesquadbalance.svg" width="22" height="22" alt="HypeSquad Balance">
+                        </div>
+                        <div class="discord-badge discord-badge-active-dev" title="Active Developer">
+                            <img src="images/badges/activedeveloper.svg" width="22" height="22" alt="Active Developer">
+                        </div>
+                        <div class="discord-badge discord-badge-early-supporter" title="Early Supporter">
+                            <img src="images/badges/discordearlysupporter.svg" width="22" height="22" alt="Early Supporter">
+                        </div>
+                        <div class="discord-badge discord-badge-bug-hunter" title="Discord Bug Hunter (Tier 1)">
+                            <img src="images/badges/discordbughunter1.svg" width="22" height="22" alt="Bug Hunter Tier 1">
+                        </div>
+                        <div class="discord-badge discord-badge-quest" title="Completed a Quest">
+                            <img src="images/badges/quest.png" width="22" height="22" alt="Completed a Quest">
+                        </div>
+                        <div class="discord-badge discord-badge-orbs" title="Orbs Apprentice">
+                            <img src="images/badges/orb.svg" width="22" height="22" alt="Orbs Apprentice">
+                        </div>
+                    </div>
                 </div>
             </div>
 
@@ -297,22 +303,13 @@
             <div class="discord-tabs">
                 <a href="./" class="discord-tab active">About</a>
                 <a href="skills/" class="discord-tab">Skills</a>
-                <a href="education/" class="discord-tab">Education</a>
+                <a href="education/" class="discord-tab">Experience</a>
                 <a href="projects/" class="discord-tab">Projects</a>
-                <a href="certificates/" class="discord-tab">Certificates</a>
+                <a href="freelance/" class="discord-tab">Freelance</a>
             </div>
 
             <!-- Content Container (Directly Static About Content) -->
             <div class="discord-section" id="content-container">
-                <!-- User Info Section -->
-                <div class="discord-user-info">
-                    <div class="user-badge">👋</div>
-                    <div class="user-intro">
-                        <h2 class="user-name">Shuvransu Sekhar Sahoo</h2>
-                        <p class="user-tagline">aka ItsCrystal • Data Scientist</p>
-                    </div>
-                </div>
-
                 <!-- About Description -->
                 <div class="discord-about-card">
                     <div class="card-header">
@@ -320,7 +317,7 @@
                         <span class="header-title">BIO</span>
                     </div>
                     <div class="card-content">
-                        <p>Hey there! I'm a passionate Data Scientist and ML practitioner who thrives on turning raw data into actionable insights and intelligent systems. From predictive modeling and exploratory data analysis to crafting modern AI-powered applications, I love building end-to-end solutions that make a real difference. When I'm not training models or wrangling datasets, you'll find me exploring emerging AI tech, contributing to open-source, or jamming to music. 🚀📊</p>
+                        <p>Hey — I&apos;m Shuvransu (ItsCrystal), a CS student, Data Scientist, and builder from Odisha. I spend most of my time training ML models, building practical AI tools and Python utilities on Linux, and shipping open-source projects with <strong>Crystal Studio Labs</strong> and <strong>Odisha Students Code Community</strong>. When I&apos;m not coding or experimenting with local models, I&apos;m listening to music, tweaking my desktop setup, or exploring whatever tech catches my curiosity next.</p>
                     </div>
                 </div>
 
@@ -333,36 +330,86 @@
                     <div class="card-content">
                         <div class="activity-grid">
                             <div class="activity-item">
-                                <div class="activity-icon">📊</div>
+                                <div class="activity-icon">🧠</div>
                                 <div class="activity-details">
-                                    <div class="activity-name">Data Science & Analytics</div>
-                                    <div class="activity-desc">Transforming complex datasets into actionable intelligence through predictive modeling, EDA, statistical analysis, and interactive visualizations.</div>
+                                    <div class="activity-name">AI, ML &amp; Local Models</div>
+                                    <div class="activity-desc">Building predictive ML pipelines, offline TensorFlow.js apps, local SLM/TTS studios, RAG workflows, and Gemini/Claude integrations.</div>
                                 </div>
                             </div>
 
                             <div class="activity-item">
-                                <div class="activity-icon">🧠</div>
+                                <div class="activity-icon">📊</div>
                                 <div class="activity-details">
-                                    <div class="activity-name">Machine Learning & AI</div>
-                                    <div class="activity-desc">Designing and deploying ML models, RAG pipelines, and integrating LLMs (Gemini, Claude, OpenAI) to create intelligent, automated solutions.</div>
+                                    <div class="activity-name">Data Science &amp; Analytics</div>
+                                    <div class="activity-desc">EDA, feature engineering, statistical modeling, and turning messy datasets into clear, practical decisions with Python and Pandas.</div>
                                 </div>
                             </div>
 
                             <div class="activity-item">
                                 <div class="activity-icon">🌐</div>
                                 <div class="activity-details">
-                                    <div class="activity-name">Web & Bot Development</div>
-                                    <div class="activity-desc">Building full-stack web applications and robust Discord/Telegram bots using Python, Flask, React, and Node.js.</div>
+                                    <div class="activity-name">Web, PWAs &amp; Flutter Apps</div>
+                                    <div class="activity-desc">Shipping offline-first PWAs, Flask/FastAPI backends, React dashboards, and cross-platform Flutter apps with SQLite persistence.</div>
                                 </div>
                             </div>
 
                             <div class="activity-item">
                                 <div class="activity-icon">⚡</div>
                                 <div class="activity-details">
-                                    <div class="activity-name">Automation & Data Engineering</div>
-                                    <div class="activity-desc">Developing custom scrapers (BeautifulSoup, Selenium), automated ETL pipelines, and scheduled workflows for data acquisition.</div>
+                                    <div class="activity-name">Bots, APIs &amp; Automation</div>
+                                    <div class="activity-desc">Crafting self-hostable status widgets, Discord/Telegram bots, scrapers, monitoring tools, and Linux developer workflows.</div>
                                 </div>
                             </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- NOW / CURRENTLY Card -->
+                <div class="discord-about-card">
+                    <div class="card-header">
+                        <span class="header-icon">⏱️</span>
+                        <span class="header-title">NOW</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="now-grid">
+                            <div class="now-item">
+                                <div class="now-label">Building</div>
+                                <div class="now-value">Crystal Studio Labs AI tools</div>
+                            </div>
+                            <div class="now-item">
+                                <div class="now-label">Studying</div>
+                                <div class="now-value">B.Tech CS (Lateral Entry, 2026)</div>
+                            </div>
+                            <div class="now-item">
+                                <div class="now-label">Availability</div>
+                                <div class="now-value"><a href="freelance/" style="color:#3ba55c;text-decoration:none;">Open for freelance ↗</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Organizations Section -->
+                <div class="discord-about-card">
+                    <div class="card-header">
+                        <span class="header-icon">🏢</span>
+                        <span class="header-title">ORGANIZATIONS</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="activity-grid">
+                            <a href="https://github.com/Crystal-Studio-Labs" target="_blank" rel="noopener noreferrer" class="activity-item" style="text-decoration: none; align-items: center;">
+                                <img src="assets/education/crystal-studio-labs-logo-98c6bd.png" alt="Crystal Studio Labs logo" width="40" height="40" class="discord-org-logo" style="width: 40px; height: 40px; object-fit: cover; flex-shrink: 0;" />
+                                <div class="activity-details">
+                                    <div class="activity-name">Crystal Studio Labs (CSL) <span style="color: #00b0f4; font-size: 12px;">↗</span></div>
+                                    <div class="activity-desc">Building AI tools, developer utilities, and open-source software products.</div>
+                                </div>
+                            </a>
+                            <a href="https://github.com/Odisha-Students-Code-Community" target="_blank" rel="noopener noreferrer" class="activity-item" style="text-decoration: none; align-items: center;">
+                                <img src="assets/education/odisha-students-code-community-logo-84ddcb.png" alt="Odisha Students Code Community logo" width="40" height="40" class="discord-org-logo" style="width: 40px; height: 40px; object-fit: cover; flex-shrink: 0;" />
+                                <div class="activity-details">
+                                    <div class="activity-name">Odisha Students Code Community (OSCC) <span style="color: #00b0f4; font-size: 12px;">↗</span></div>
+                                    <div class="activity-desc">Student-led developer community for workshops, hackathons, and open-source learning.</div>
+                                </div>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -375,36 +422,39 @@
                     </div>
                     <div class="card-content"
                         style="padding: 12px; display: flex; justify-content: center; background-color: #202225;">
-                        <img src="https://lanyard.cnrad.dev/api/879695880528216075?showDisplayName=true&hideSpotify=true&hideDiscrim=true&hideStatus=true&hideTag=true&hideTimestamp=true"
+                        <img src="https://lanyard.cnrad.dev/api/879695880528216075?theme=dark&bg=2f3136&borderRadius=0px&showDisplayName=true&hideSpotify=true&hideDiscrim=true&hideStatus=true&hideTag=true&hideTimestamp=true&idleMessage=Coding%20something%20cool..."
                             alt="Discord Rich Presence"
-                            style="width: 100%; max-width: 400px; display: block; border-radius: 0;" />
+                            style="width: 100%; max-width: 400px; display: block; border-radius: 0;"
+                            loading="lazy"
+                            onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=&quot;color:#b9bbbe;font-family:\'Courier New\',monospace;font-size:12px;&quot;>Discord presence offline</span>';" />
                     </div>
                 </div>
 
-                <!-- Spotify Activity -->
+                <!-- Music Status Activity -->
                 <div class="discord-about-card">
                     <div class="card-header">
                         <span class="header-icon">🎵</span>
-                        <span class="header-title">SPOTIFY ACTIVITY</span>
+                        <span class="header-title">MUSIC ACTIVITY</span>
                     </div>
                     <div class="card-content">
                         <div class="spotify-widget">
-                            <img src="https://spotify-live-banner.vercel.app/?recently_playing=true&blur=true&eq_color=rainbow&theme=dark"
-                                alt="Spotify Activity" />
+                            <img src="https://music-status-banner.vercel.app/"
+                                alt="Live Music Status Banner"
+                                onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=&quot;color:#b9bbbe;font-family:\'Courier New\',monospace;font-size:12px;&quot;>Playback idle</span>';" />
                         </div>
                     </div>
                 </div>
             </div>
 
             <!-- Footer -->
-            <div class="discord-footer">
+            <footer class="discord-footer">
                 <div class="discord-footer-content">
                     <div class="discord-footer-text">
                         Made with 💜 and ☕ by <span class="discord-footer-highlight">Shuvransu Sekhar Sahoo</span>
                     </div>
                     <div class="discord-footer-links">
                         <a href="https://github.com/SahooShuvranshu/SahooShuvranshu.github.io" target="_blank"
-                            class="discord-footer-link" title="View Source Code">
+                            class="discord-footer-link" title="View Source Code" rel="noopener noreferrer">
                             <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
                                 <path
                                     d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
@@ -413,7 +463,7 @@
                         </a>
                         <span class="discord-footer-divider">•</span>
                         <a href="https://github.com/SahooShuvranshu" target="_blank" class="discord-footer-link"
-                            title="GitHub Profile">
+                            title="GitHub Profile" rel="noopener noreferrer">
                             <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
                                 <path
                                     d="M20 0H4v24h16V0zM6 21v-2h2v2H6zm0-5v-2h2v2H6zm0-5V9h2v2H6zm0-5V4h2v2H6zm5 15v-5h2v5h-2zm0-7V9h2v2h-2zm0-5V4h2v2h-2zm7 12v-2h-2v2h2zm0-5v-2h-2v2h2zm0-5V9h-2v2h2zm0-5V4h-2v2h2z" />
@@ -421,21 +471,40 @@
                             Projects
                         </a>
                         <span class="discord-footer-divider">•</span>
-                        <a href="mailto:sahooshuvranshusekhar@gmail.com" class="discord-footer-link" title="Email Me">
+                        <a href="mailto:contact@sahooshuvranshu.is-a.dev" class="discord-footer-link" title="Email Me">
                             <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
                                 <path
                                     d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
                             </svg>
                             Contact
                         </a>
+                                            <span class="discord-footer-divider">•</span>
+                        <a href="#" class="discord-top-btn" title="Back to top">↑ Top</a>
                     </div>
                     <div class="discord-footer-tagline">
                         © 2026 All rights reserved.
                     </div>
                 </div>
-            </div>
+            </footer>
         </div>
     </div>
+    <script>
+        (function () {
+            var copyEl = document.getElementById('copyDiscordTag');
+            var toast = document.getElementById('copyToast');
+            if (copyEl && toast) {
+                copyEl.addEventListener('click', function () {
+                    var handle = 'Shuvransu Sekhar Sahoo#2801';
+                    if (navigator.clipboard) {
+                        navigator.clipboard.writeText(handle).catch(function () {});
+                    }
+                    toast.classList.add('show');
+                    setTimeout(function () { toast.classList.remove('show'); }, 1500);
+                });
+            }
+        })();
+    </script>
+    <script src="js/snow.js" defer></script>
 </body>
 
 </html>

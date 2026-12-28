@@ -1,28 +1,28 @@
 {
   "work": [
     {
-      "title": "Technology Consulting Intern",
-      "organization": "Deloitte",
-      "link": "https://www2.deloitte.com/",
-      "label": "Deloitte (Australia)",
-      "dateRange": "Oct 2025 - Jan 2026",
-      "fullDate": "📅 October 2025 - January 2026",
-      "status": "completed",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOBXOaR1bmoRbAOYQwi_vHtykN2PWI169FoRv-O8dt2CrFnX1fHRwdJeVz&s=10",
-      "bannerImage": "https://media.deloitte.com/is/image/deloitte/people-job-search-banner:Mobile?$Responsive$&fmt=webp&fit=stretch,1&dpr=on,2.625",
-      "description": "Assisted in technology strategy development for Fortune 500 clients. Conducted market research and feasibility studies."
+      "title": "Founder & Lead Builder",
+      "organization": "Crystal Studio Labs",
+      "link": "https://github.com/Crystal-Studio-Labs",
+      "label": "Crystal Studio Labs (CSL)",
+      "dateRange": "2026 - Present",
+      "fullDate": "📅 2026 - Present",
+      "status": "ongoing",
+      "logo": "../assets/education/crystal-studio-labs-logo-98c6bd.png",
+      "bannerImage": "../assets/education/csl-banner.png",
+      "description": "Building open-source software, AI tools, and developer utilities under Crystal Studio Labs."
     },
     {
-      "title": "Data Analytics Intern",
-      "organization": "Deloitte",
-      "link": "https://www2.deloitte.com/",
-      "label": "Deloitte (Australia)",
-      "dateRange": "Oct 2025 - Jan 2026",
-      "fullDate": "📅 October 2025 - January 2026",
-      "status": "completed",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOBXOaR1bmoRbAOYQwi_vHtykN2PWI169FoRv-O8dt2CrFnX1fHRwdJeVz&s=10",
-      "bannerImage": "https://media.deloitte.com/is/image/deloitte/people-job-search-banner:Mobile?$Responsive$&fmt=webp&fit=stretch,1&dpr=on,2.625",
-      "description": "Built data visualization dashboards and performed statistical analysis. Created automated reporting systems using Python and Power BI."
+      "title": "Community Builder",
+      "organization": "Odisha Students Code Community",
+      "link": "https://github.com/Odisha-Students-Code-Community",
+      "label": "Odisha Students Code Community (OSCC)",
+      "dateRange": "2026 - Present",
+      "fullDate": "📅 2026 - Present",
+      "status": "ongoing",
+      "logo": "../assets/education/odisha-students-code-community-logo-84ddcb.png",
+      "bannerImage": "../assets/education/oscc-banner.png",
+      "description": "Collaborating with students on hackathons, workshops, and open-source community initiatives across Odisha."
     },
     {
       "title": "AI & ML Intern",
@@ -32,8 +32,8 @@
       "dateRange": "Jun 2026 - Jun 2026",
       "fullDate": "📅 June 2026 - June 2026",
       "status": "completed",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDNM0WK9gNrUkJwpQ_I7F7MHL1AqlrZ18TLsol5PV9HpJJhgzh-VtuOT0&s=10",
-      "bannerImage": "https://www.cttc.gov.in/images/lib/c1.jpg",
+      "logo": "../assets/education/central-tool-room---training-cen-logo-5d1da2.jpg",
+      "bannerImage": "../assets/education/central-tool-room---training-cen-banner-952f3f.jpg",
       "description": "Successfully completed a one-month Industrial Training in Artificial Intelligence & Machine Learning at Central Tool Room & Training Centre (CTTC), Bhubaneswar, under the Ministry of MSME, Government of India.\n\n• Completed intensive training in Python programming for AI & Machine Learning.\n• Gained hands-on experience with Supervised and Unsupervised Machine Learning techniques.\n• Learned Natural Language Processing (NLP), Computer Vision, and Deep Learning using Keras.\n• Developed a Face Recognition Attendance System as part of the practical project work.\n• Received industrial software training with exposure to real-world engineering and production environments.\n• Strengthened problem-solving, analytical thinking, and practical AI/ML implementation skills through hands-on sessions.\n\nSuccessfully completed the training from 1 June 2026 to 30 June 2026 and was awarded the official Course Completion Certificate and Industrial Training Completion Letter by CTTC, Bhubaneswar."
     },
     {
@@ -44,8 +44,8 @@
       "dateRange": "Jan 2026 - Jun 2026",
       "fullDate": "📅 January 2026 - June 2026",
       "status": "completed",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOYsJ5nVZ33ffq9oSnPxwl8RAhvIKByw_BdTDIYqDJbw&s=10",
-      "bannerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOD3L8r0naUg48_wQ-3HqVnQMWzLxhLjINT56JnJxv9hfywYxQ4yVVKA&s=10",
+      "logo": "../assets/education/geeksforgeeks-logo-06e235.jpg",
+      "bannerImage": "../assets/education/geeksforgeeks-banner-28c43b.jpg",
       "description": "Selected as the Official Campus Mantri (Campus Representative) for GeeksforGeeks, serving as a bridge between the organization and the student community to promote technical learning and student engagement.\n\n• Promoted GeeksforGeeks learning initiatives, coding resources, and technical programs.\n• Organized and supported campus-level technical activities and community events.\n• Encouraged students to participate in coding challenges and skill development programs.\n• Represented the GeeksforGeeks brand while maintaining professionalism and leadership.\n• Collaborated with students and the GeeksforGeeks team to increase community engagement.\n\nThis experience strengthened my leadership, communication, event management, community building, and teamwork skills while contributing to the growth of the student developer ecosystem."
     },
     {
@@ -56,8 +56,8 @@
       "dateRange": "Oct 2025 - Jan 2026",
       "fullDate": "📅 October 2025 - January 2026",
       "status": "completed",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOBXOaR1bmoRbAOYQwi_vHtykN2PWI169FoRv-O8dt2CrFnX1fHRwdJeVz&s=10",
-      "bannerImage": "https://media.deloitte.com/is/image/deloitte/people-job-search-banner:Mobile?$Responsive$&fmt=webp&fit=stretch,1&dpr=on,2.625",
+      "logo": "../assets/education/deloitte-australia-logo-ee8d75.jpg",
+      "bannerImage": "../assets/education/deloitte-australia-banner-87f7ab.webp",
       "description": "Successfully completed the Deloitte Australia Cyber Job Simulation on Forage, gaining practical exposure to enterprise cybersecurity workflows and security analysis in a simulated business environment.\n\n• Analyzed web server activity logs to identify anomalies and potential security threats.\n• Assisted in simulated incident response and cyber breach mitigation scenarios.\n• Evaluated user activity patterns to detect suspicious behavior and report findings.\n• Strengthened understanding of cybersecurity operations, threat detection, and risk assessment.\n• Developed analytical thinking through practical security investigation exercises.\n\nThis experience enhanced my cybersecurity knowledge and provided valuable insight into enterprise security operations, incident response, and threat analysis."
     },
     {
@@ -68,8 +68,8 @@
       "dateRange": "Sep 2025 - Oct 2025",
       "fullDate": "📅 September 2025 - October 2025",
       "status": "completed",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDNM0WK9gNrUkJwpQ_I7F7MHL1AqlrZ18TLsol5PV9HpJJhgzh-VtuOT0&s=10",
-      "bannerImage": "https://www.cttc.gov.in/images/lib/c1.jpg",
+      "logo": "../assets/education/central-tool-room---training-cen-logo-5d1da2.jpg",
+      "bannerImage": "../assets/education/central-tool-room---training-cen-banner-952f3f.jpg",
       "description": "Successfully completed the Entrepreneurship-cum-Skill Development Programme (E-SDP) in Artificial Intelligence & Machine Learning at Central Tool Room & Training Centre (CTTC), Bhubaneswar, under the Ministry of MSME, Government of India.\n\n• Learned Python programming, Machine Learning, and Deep Learning fundamentals.\n• Explored Generative AI, Agentic AI, and practical AI/ML applications.\n• Worked on industry-oriented learning activities and practical implementations.\n• Strengthened analytical thinking, problem-solving, and technical development skills.\n• Gained exposure to entrepreneurship and innovation-driven technology development.\n\nThis programme provided valuable hands-on learning in Artificial Intelligence and Machine Learning while strengthening my practical skills and understanding of emerging technologies."
     },
     {
@@ -80,8 +80,8 @@
       "dateRange": "Jun 2025 - Jul 2025",
       "fullDate": "📅 June 2025 - July 2025",
       "status": "completed",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFDDoz-jP2_mFTcgwHcXxH5gQBXxnHz5Dqb0bTtNbbQ1ZvvGqMgxuhoLg&s=10",
-      "bannerImage": "https://link.okcl.org/static/newTemplate/assets/images/okclBuilding.jpeg",
+      "logo": "../assets/education/odisha-knowledge-corporation-lim-logo-f7ac8d.jpg",
+      "bannerImage": "../assets/education/odisha-knowledge-corporation-lim-banner-8a1666.jpg",
       "description": "Worked on a real-time project titled \"News Scraper using Python Programming (Youth Times)\", focused on extracting news articles from live websites using web scraping techniques.\n\n• Built a custom web scraper using Python and BeautifulSoup.\n• Parsed and organized structured data from multiple news sources.\n• Applied backend logic for automation and data processing.\n• Improved debugging, data handling, and script optimization skills.\n• Contributed to developing a practical solution for automated news aggregation.\n\nThis internship provided valuable hands-on experience in Python development, backend scripting, web scraping, and working with real-world data processing workflows."
     }
   ],
@@ -94,8 +94,8 @@
       "dateRange": "Aug 2026 - Present",
       "fullDate": "📅 August 2026 - Present",
       "status": "ongoing",
-      "logo": "https://cdn-prod.mybharats.in/organization/DL-ns-70bcafd3-854a-4faa-b1a3-5d313df6e060_LOGO.jpg",
-      "bannerImage": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAG9M_tASdntZzDeIy8N_UwnTgq6O3oxuDGsr0XUx2xqn1b2ZLm-_K3DK0ONLvng4fykmSp69MkyOrqt5n1wTSHaXL_9-uYJN6agQQdiZSWkXSe79wlG0haxtOSTBcbQzq785mrkokGwsUoy=s1360-w1360-h1020-rw",
+      "logo": "../assets/education/nilachala-polytechnic-college-of-logo-c5e6ff.jpg",
+      "bannerImage": "../assets/education/nilachala-polytechnic-college-of-banner-66c71d.jpg",
       "description": "Starting lateral entry Bachelor of Technology in Computer Science directly as a second-year student from August 2026 at Nilachala Polytechnic College of Engineering, Bhubaneswar. Gaining advanced training and core academic concepts in software engineering, programming structures, database management systems, and cybersecurity."
     },
     {
@@ -106,8 +106,8 @@
       "dateRange": "Aug 2023 - May 2026",
       "fullDate": "📅 August 2023 - May 2026",
       "status": "completed",
-      "logo": "https://cdn-prod.mybharats.in/organization/DL-ns-70bcafd3-854a-4faa-b1a3-5d313df6e060_LOGO.jpg",
-      "bannerImage": "https://nilachalpolytechnic.ac.in/assets/images/E-LIBRARY.jpg",
+      "logo": "../assets/education/nilachala-polytechnic-college-of-logo-c5e6ff.jpg",
+      "bannerImage": "../assets/education/nilachala-polytechnic-college-of-banner-66c71d.jpg",
       "description": "Completed three-year Diploma program in Computer Science at Nilachala Polytechnic College of Engineering, Bhubaneswar in May 2026. Gaining comprehensive knowledge in programming languages (C, C++, Java, Python), database management systems, web development, software engineering principles, and cybersecurity fundamentals. Hands-on experience with practical projects and laboratory work."
     },
     {
@@ -118,8 +118,8 @@
       "dateRange": "Mar 2013 -  April 2023",
       "fullDate": "📅 March 2013 - April 2023",
       "status": "completed",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5EvBpAGe_WKmbhQclH6Kl82DCCDxoaBjmr9wKruU2wHS_MxicOQvitmY&s=10",
-      "bannerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu7JrUtB8uun7b8L4jJ517RZ8tX1b5YD8BO_p9xEeJQh6IkOf7Iy1Ck_A&s=10",
+      "logo": "../assets/education/dav-public-school--rourkela-logo-454b1e.jpg",
+      "bannerImage": "../assets/education/dav-public-school--rourkela-banner-c90403.jpg",
       "description": "Completed foundational education from Class 1 to 10 at DAV Public School, Rourkela, following CBSE curriculum. Developed strong foundation in Science, Mathematics, and English. Participated in various academic competitions and extracurricular activities. Built core concepts that laid groundwork for technical education."
     }
   ]

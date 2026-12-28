@@ -2,7 +2,7 @@
   {
     "title": "Direct Email",
     "desc": "Send me an email for collaborations or opportunities.",
-    "url": "mailto:sahooshuvranshusekhar@gmail.com",
+    "url": "mailto:contact@sahooshuvranshu.is-a.dev",
     "icon": "fa-solid fa-envelope",
     "color": "#EA4335"
   },
@@ -54,27 +54,6 @@
     "url": "https://bsky.app/profile/sahooshuvranshu.is-a.dev",
     "icon": "fa-brands fa-bluesky",
     "color": "#0085FF"
-  },
-  {
-    "title": "Threads",
-    "desc": "Join the conversation and check out my latest text updates.",
-    "url": "https://www.threads.net/@its_shuvranshu.alive",
-    "icon": "fa-brands fa-threads",
-    "color": "#f2f3f5"
-  },
-  {
-    "title": "Reddit",
-    "desc": "See my discussions, communities, and tech threads.",
-    "url": "https://www.reddit.com/user/Its_Shuvranshu/",
-    "icon": "fa-brands fa-reddit",
-    "color": "#FF4500"
-  },
-  {
-    "title": "Instagram",
-    "desc": "Check out my photos, stories, and daily highlights.",
-    "url": "https://www.instagram.com/its_shuvranshu.alive/",
-    "icon": "fa-brands fa-instagram",
-    "color": "#E1306C"
   },
   {
     "title": "Snapchat",
