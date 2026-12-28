@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Allow: /about/
+Allow: /skills/
+Allow: /education/
+Allow: /projects/
+Allow: /freelance/
+Allow: /socials/
+Allow: /llms.txt
+
+Sitemap: https://sahooshuvranshu.is-a.dev/sitemap.xml

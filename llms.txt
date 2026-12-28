@@ -1,0 +1,47 @@
+# Shuvransu Sekhar Sahoo (ItsCrystal)
+
+> Data Scientist, Machine Learning Developer, and Systems Builder from Odisha, India. Founder & Lead Builder at Crystal Studio Labs (CSL) and Community Builder at Odisha Students Code Community (OSCC).
+
+## Key Facts
+- Live Portfolio: https://sahooshuvranshu.is-a.dev/
+- Blog: https://sahooshuvranshu.is-a.dev/blog/
+- Socials Hub: https://sahooshuvranshu.is-a.dev/socials/
+- Freelance Services: https://sahooshuvranshu.is-a.dev/freelance/
+- Email: contact@sahooshuvranshu.is-a.dev
+- GitHub: https://github.com/SahooShuvranshu
+- LinkedIn: https://www.linkedin.com/in/shuvranshu-sekhar-sahoo-931396207/
+- Location: Bhubaneswar, Odisha, India (IST · UTC+5:30)
+- Education: B.Tech in Computer Science (Lateral Entry, 2026) — Nilachala Polytechnic College of Engineering, Bhubaneswar
+- Organizations:
+  - Crystal Studio Labs (CSL): https://github.com/Crystal-Studio-Labs
+  - Odisha Students Code Community (OSCC): https://github.com/Odisha-Students-Code-Community
+
+## Core Capabilities
+- **AI, ML & Local Models:** Predictive ML pipelines, offline TensorFlow.js apps, local SLM/TTS studios, RAG workflows, and LLM integrations (Gemini, Claude).
+- **Data Science & Analytics:** EDA, feature engineering, statistical modeling, Python, Pandas, NumPy, Scikit-Learn, PyTorch.
+- **Web, PWAs & Flutter Apps:** Offline-first PWAs, Flask/FastAPI APIs, React dashboards, cross-platform Flutter apps with SQLite persistence.
+- **Bots, APIs & Automation:** Self-hostable status widgets, Discord/Telegram bots, custom web scrapers, monitoring platforms, and Linux developer workflows.
+
+## Featured Projects (13 Total)
+- **Crystal Heimdall 2.0:** Real-time uptime & synthetic telemetry deck (https://crystal-heimdall.vercel.app | https://github.com/Crystal-Studio-Labs/Crystal-Heimdall)
+- **Music Status Banner:** Keyless Liquid Glass SVG music status banners for GitHub READMEs & websites (https://music-status-banner.vercel.app/about | https://github.com/SahooShuvranshu/Music-Status-Banner)
+- **Kitten-TTS 2 Studio:** Local speech synthesis & zero-shot voice cloning studio (https://sahooshuvranshu.github.io/KittenTTS-Studio | https://github.com/SahooShuvranshu/KittenTTS-Studio)
+- **KrishiSetu AI:** 100% offline crop disease pathologist using MobileNetV3 TensorFlow.js (https://github.com/SahooShuvranshu/KrishiSetu-AI)
+- **UniRoll:** Offline-first universal attendance register PWA (https://uniroll.vercel.app/ | https://github.com/Crystal-Studio-Labs/UniRoll)
+- **Campus Relay:** Resilient campus operating layer for BPUT Hackathon 2026 (https://github.com/Crystal-Studio-Labs/Campus-Relay)
+- **InkMD:** Cross-platform Markdown note-taking studio with Google Drive sync (https://github.com/Crystal-Studio-Labs/InkMD)
+- **GitCraft:** Open-source GitHub SVG cards & profile showcase engine (https://github.com/Crystal-Studio-Labs/GitCraft)
+- **Argus:** Open-source developer engineering project under CSL (https://github.com/Crystal-Studio-Labs/Argus)
+- **Crystal Money Manager:** Cross-platform Flutter personal finance app with Drift SQLite
+- **KillSwitch.swf:** 60 FPS HTML5 Canvas stickman fighter with local Gemma adaptive AI
+- **Youth Times:** Student-led online newspaper platform (https://youthtimes.social | https://github.com/SahooShuvranshu/Youth-Times-Website)
+- **Spotify Refresh Token Generator:** Self-hostable Flask OAuth2 helper (https://spotify-refresh-token-generator.onrender.com/ | https://github.com/SahooShuvranshu/Spotify-Refresh-Token-Generator)
+
+## Site Map
+- `/` — Profile overview (Bio, What I Do, Now, Organizations, live Lanyard & Music Status Banner)
+- `/about/` — Standalone synced overview page
+- `/skills/` — GitHub stats, languages, streak & technical stack
+- `/education/` — Experience (CSL, OSCC, internships) & academic timeline
+- `/projects/` — Searchable showcase of 13 projects
+- `/freelance/` — Availability, services, 3-step workflow, inquiry CTAs & FAQ
+- `/socials/` — 10 active social & contact endpoints
