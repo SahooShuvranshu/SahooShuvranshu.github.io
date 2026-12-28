@@ -35,7 +35,7 @@ Built with **zero frameworks** (pure HTML5, CSS3, Vanilla JS) and deployed on **
 
 <br />
 
-![Profile Views](https://count.getloli.com/@SahooShuvranshu?name=SahooShuvranshu&theme=nixietube-1&padding=6&offset=0&align=top&scale=0.6&pixelated=0&darkmode=1)
+<img src="https://count.getloli.com/@SahooShuvranshu?name=SahooShuvranshu&theme=3d-num&scale=0.6&darkmode=1" alt="Profile Views" />
 
 </div>
 
