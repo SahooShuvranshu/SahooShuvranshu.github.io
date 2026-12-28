@@ -1,17 +1,37 @@
+<div align="center">
+
 # Security Policy
 
-## Supported Versions
+**Private vulnerability reporting for [sahooshuvranshu.is-a.dev](https://sahooshuvranshu.is-a.dev/).**
 
-Only the latest version of the repository is actively supported with security updates.
+</div>
 
-| Version | Supported          |
-| ------- | ------------------ |
-| Latest  | :white_check_mark: |
+---
 
-## Reporting a Vulnerability
+## 🛡️ Supported Versions
 
-Please do not open a public issue on GitHub for security vulnerabilities. Instead, report security bugs or concerns directly via email to:
+| Version | Status |
+| :--- | :--- |
+| **`main` (latest)** | ✅ Actively maintained |
+| **Older commits / `backup/retro-discord`** | ❌ Archived snapshot |
 
-**contact@sahooshuvranshu.is-a.dev**
+---
 
-We will acknowledge receipt of your vulnerability report within 48 hours and work with you to resolve the concern.
+## 📬 Reporting a Vulnerability
+
+> [!IMPORTANT]
+> **Do not open a public GitHub issue for security vulnerabilities.**
+
+Please send vulnerability details privately to:
+
+- **Email:** [contact@sahooshuvranshu.is-a.dev](mailto:contact@sahooshuvranshu.is-a.dev)
+
+Include reproduction steps, affected URL or file path, and potential impact. Reports are acknowledged within **48 hours** and addressed promptly.
+
+---
+
+## 🔒 Security Baseline
+
+- Zero server-side execution or user database (100% static GitHub Pages).
+- External links use `rel="noopener noreferrer"`.
+- No raw certificate/PII scans stored in the active branch.

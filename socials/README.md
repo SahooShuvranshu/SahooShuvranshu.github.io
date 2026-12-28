@@ -1,37 +1,43 @@
-# 🔗 Discord-Style Socials Hub - Shuvranshu Sekhar Sahoo
+<div align="center">
 
-A premium, standalone linktree alternative designed to look and feel exactly like the retro Discord user profile modal. Part of the personal portfolio portal of Shuvranshu Sekhar Sahoo (Data Scientist & ML Practitioner) hosted at [sahooshuvranshu.is-a.dev](https://sahooshuvranshu.is-a.dev/).
+# Socials Hub
 
-🌐 **Live Demo:** https://sahooshuvranshu.is-a.dev/socials/
+**Standalone Discord-style links hub for [Shuvransu Sekhar Sahoo](https://sahooshuvranshu.is-a.dev/).**  
+A fast, zero-dependency Linktree alternative matching the exact retro Discord brutalist theme.
+
+<p>
+  <a href="https://sahooshuvranshu.is-a.dev/socials/">🌐 Open Socials Hub</a> •
+  <a href="https://sahooshuvranshu.is-a.dev/">🏠 Main Portfolio</a> •
+  <a href="https://sahooshuvranshu.is-a.dev/blog/">📝 Blog</a>
+</p>
+
+</div>
 
 ---
 
 ## ✨ Features
 
-- 🎨 **Discord Retro UI Layout** - Beautiful replicating profile container, custom statuses, and interactive badges with tooltips.
-- 📺 **Full Brand Consistency** - Shared style, colors, shadows, and assets matching the main site and blog.
-- 📱 **Mobile & Tablet Responsive** - Fluid layout scaling for mobile screens.
-- ⚡ **Zero Dependencies** - High performance, clean CSS structure.
+| Feature | Details |
+| :--- | :--- |
+| **Discord Brutalist UI** | Sharp `0px` geometry, self-hosted pixel-art backdrop & banner GIFs, and matching `Blog` / `Return To Home` header bar. |
+| **JSON-Driven Links** | All **10 active channels** load dynamically from [`links.json`](links.json) (Email, GitHub, Codeberg, Matrix, Discord, LinkedIn, X, Bluesky, Snapchat, YouTube). |
+| **Responsive & Lightweight** | Mobile-first flex layout with zero horizontal overflow, pixel snowfall (`../js/snow.js`), and zero build dependencies. |
 
 ---
 
-## 📁 Project Structure
+## 📁 Structure
 
-```
+```text
 socials/
-├── index.html              # Socials Hub profile interface
-├── links.json              # Dynamic dataset of social channels & profiles
-└── README.md               # This file
+├── index.html   # Socials Hub interface
+├── links.json   # Active social channels dataset (10 entries)
+└── README.md    # Documentation
 ```
 
 ---
 
-## 📧 Contact
+## 📬 Contact
 
-**Shuvranshu Sekhar Sahoo**
-*Data Scientist & Machine Learning Practitioner*
-
-- 🌐 Portfolio: [sahooshuvranshu.is-a.dev](https://sahooshuvranshu.is-a.dev/)
-- 📝 Blog: [sahooshuvranshu.is-a.dev/blog/](https://sahooshuvranshu.is-a.dev/blog/)
-- 🔗 Socials: [sahooshuvranshu.is-a.dev/socials/](https://sahooshuvranshu.is-a.dev/socials/)
-- 🐙 GitHub: [@SahooShuvranshu](https://github.com/SahooShuvranshu)
+- **Email:** [contact@sahooshuvranshu.is-a.dev](mailto:contact@sahooshuvranshu.is-a.dev)
+- **GitHub:** [@SahooShuvranshu](https://github.com/SahooShuvranshu)
+- **Live Hub:** [sahooshuvranshu.is-a.dev/socials/](https://sahooshuvranshu.is-a.dev/socials/)
