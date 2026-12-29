@@ -324,9 +324,9 @@
         }
 
         .back-btn {
-            background-color: #3ba55c;
+            background-color: #2f3136;
             color: white !important;
-            border: 2px solid #2d7d46;
+            border: 2px solid #40444b;
             border-radius: 0;
             padding: 8px 12px;
             font-size: 14px;
@@ -343,7 +343,32 @@
         }
 
         .back-btn:hover {
-            background-color: #2d7d46;
+            background-color: #40444b;
+            transform: translate(-1px, -1px);
+            box-shadow: 3px 3px 0 #18191c;
+        }
+
+        .slot-btn {
+            background-color: #faa61a;
+            color: #18191c !important;
+            border: 2px solid #d98b10;
+            border-radius: 0;
+            padding: 8px 12px;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            box-shadow: 2px 2px 0 #18191c;
+            font-family: 'Courier New', Courier, monospace;
+            letter-spacing: 0.5px;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .slot-btn:hover {
+            background-color: #d98b10;
             transform: translate(-1px, -1px);
             box-shadow: 3px 3px 0 #18191c;
         }
@@ -384,7 +409,8 @@
             }
 
             .back-btn,
-            .blog-btn {
+            .blog-btn,
+            .slot-btn {
                 font-size: 11px;
                 padding: 6px 10px;
             }
@@ -411,10 +437,12 @@
             }
 
             .blog-btn,
-            .back-btn {
+            .back-btn,
+            .slot-btn {
                 font-size: 11px;
                 padding: 7px 10px;
-                flex: 1 1 calc(50% - 4px);
+                flex: 1 1 0;
+                min-width: 0;
                 justify-content: center;
             }
         }
@@ -690,11 +718,14 @@
                 <span>CONNECT WITH ME</span>
             </div>
             <div class="header-right">
+                <a href="https://sahooshuvranshu.is-a.dev/slot/" class="slot-btn" title="Book a Slot">
+                    Slot
+                </a>
                 <a href="https://sahooshuvranshu.is-a.dev/blog/" class="blog-btn" title="View Blog">
                     Blog
                 </a>
                 <a href="../" class="back-btn" title="Return to Home">
-                    Return To Home
+                    Home
                 </a>
             </div>
         </div>
@@ -770,7 +801,7 @@
             <footer class="discord-footer">
                 <div class="discord-footer-content">
                     <div class="discord-footer-text">
-                        Made with 💜 and ☕ by <span class="discord-footer-highlight">Shuvransu Sekhar Sahoo</span>
+                        Made with ❤️ and ☕ by <span class="discord-footer-highlight">Shuvransu Sekhar Sahoo</span>
                     </div>
                     <div class="discord-footer-links">
                         <a href="https://github.com/SahooShuvranshu/SahooShuvranshu.github.io" target="_blank"

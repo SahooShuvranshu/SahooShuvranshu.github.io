@@ -118,7 +118,8 @@ body {
 
 .portfolio-header-right .discord-social-tree-btn,
 .portfolio-header-right .discord-blog-btn,
-.portfolio-header-right .discord-contact-btn {
+.portfolio-header-right .discord-contact-btn,
+.portfolio-header-right .discord-slot-btn {
     position: static;
     padding: 6px 11px;
     font-size: 12.5px;
@@ -143,7 +144,8 @@ body {
 
     .portfolio-header-right .discord-social-tree-btn,
     .portfolio-header-right .discord-blog-btn,
-    .portfolio-header-right .discord-contact-btn {
+    .portfolio-header-right .discord-contact-btn,
+    .portfolio-header-right .discord-slot-btn {
         font-size: 11px;
         padding: 5px 9px;
     }
@@ -171,7 +173,8 @@ body {
 
     .portfolio-header-right .discord-social-tree-btn,
     .portfolio-header-right .discord-blog-btn,
-    .portfolio-header-right .discord-contact-btn {
+    .portfolio-header-right .discord-contact-btn,
+    .portfolio-header-right .discord-slot-btn {
         flex: 1 1 0;
         min-width: 0;
         max-width: none;
@@ -689,6 +692,31 @@ body {
 
 .discord-blog-btn:hover {
     background-color: #4752c4;
+    transform: translate(-1px, -1px);
+    box-shadow: 3px 3px 0 #18191c;
+}
+
+.discord-slot-btn {
+    background-color: #faa61a;
+    color: #18191c;
+    border: 2px solid #d98b10;
+    border-radius: 0;
+    padding: 8px 12px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 2px 2px 0 #18191c;
+    font-family: 'Courier New', Courier, monospace;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+}
+
+.discord-slot-btn:hover {
+    background-color: #d98b10;
     transform: translate(-1px, -1px);
     box-shadow: 3px 3px 0 #18191c;
 }
