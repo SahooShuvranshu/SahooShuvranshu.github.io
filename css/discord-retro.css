@@ -703,7 +703,7 @@ body {
     border-radius: 0;
     padding: 8px 12px;
     font-size: 14px;
-    font-weight: 700;
+    font-weight: 500;
     cursor: pointer;
     transition: all 0.15s ease;
     display: flex;
@@ -1102,7 +1102,8 @@ textarea:focus-visible {
 
     .discord-contact-btn,
     .discord-social-tree-btn,
-    .discord-blog-btn {
+    .discord-blog-btn,
+    .discord-slot-btn {
         position: static !important;
         font-size: 12px;
         padding: 8px 12px;
@@ -1204,7 +1205,8 @@ textarea:focus-visible {
 
     .discord-contact-btn,
     .discord-social-tree-btn,
-    .discord-blog-btn {
+    .discord-blog-btn,
+    .discord-slot-btn {
         font-size: 11px;
         padding: 7px 10px;
         flex: 1 1 0;
