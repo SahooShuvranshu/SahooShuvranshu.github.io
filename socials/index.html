@@ -118,22 +118,173 @@
             border-radius: 0;
         }
 
-        .discord-avatar {
+        .discord-avatar-wrap {
+            position: relative;
+            display: inline-block;
             width: 120px;
             height: 120px;
+            margin-bottom: 0;
+            padding: 5px;
             border-radius: 50%;
-            border: 6px solid #2f3136;
+            background-color: #202225;
+            flex-shrink: 0;
+        }
+
+        .discord-avatar-wrap::before {
+            content: '';
+            position: absolute;
+            inset: -3px;
+            border-radius: 50%;
+            border: 2.5px solid transparent;
+            border-top-color: #5865f2;
+            border-right-color: #00b0f4;
+            border-bottom-color: rgba(88, 101, 242, 0.25);
+            pointer-events: none;
+            animation: avatarRingSpin 6s linear infinite;
+        }
+
+        @keyframes avatarRingSpin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .discord-avatar {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            border: 3px solid #2f3136;
             background-color: #2f3136;
-            margin-bottom: 12px;
+            margin-bottom: 0;
             display: block;
+            object-fit: cover;
+        }
+
+        .discord-status-dot {
+            position: absolute;
+            right: 6px;
+            bottom: 6px;
+            z-index: 2;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background-color: #3ba55c;
+            border: 5px solid #2f3136;
+            box-shadow: 0 0 0 1px rgba(59, 165, 92, 0.35);
+            animation: discordOnlinePulse 2.8s ease-in-out infinite;
+        }
+
+        @keyframes discordOnlinePulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(59, 165, 92, 0.45); }
+            50% { box-shadow: 0 0 0 5px rgba(59, 165, 92, 0); }
+        }
+
+        .discord-avatar-row {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            flex-wrap: nowrap;
+            margin-bottom: 14px;
+        }
+
+        .discord-identity-col {
+            flex: 1;
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .discord-identity-col .discord-username {
+            margin-bottom: 0;
+            font-size: 19px;
+        }
+
+        .discord-identity-col .discord-badges {
+            margin: 4px 0 0 -2px;
+            gap: 10px;
+        }
+
+        .discord-status-bubble {
+            position: relative;
+            display: inline-block;
+            align-self: flex-start;
+            background-color: #202225;
+            border: 2px solid #40444b;
+            box-shadow: 3px 3px 0 #18191c;
+            padding: 5px 11px;
+            color: #dcddde;
+            font-size: 11.5px;
+            font-family: 'Courier New', Courier, monospace;
+            line-height: 1.35;
+            margin-top: 2px;
+        }
+
+        .discord-status-bubble::before {
+            content: '';
+            position: absolute;
+            left: -8px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 0;
+            height: 0;
+            border-top: 6px solid transparent;
+            border-bottom: 6px solid transparent;
+            border-right: 7px solid #40444b;
+        }
+
+        .discord-status-bubble::after {
+            content: '';
+            position: absolute;
+            left: -5px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 0;
+            height: 0;
+            border-top: 4px solid transparent;
+            border-bottom: 4px solid transparent;
+            border-right: 5px solid #202225;
+        }
+
+        @media (max-width: 520px) {
+            .discord-avatar-row {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 12px;
+            }
+
+            .discord-status-bubble::before,
+            .discord-status-bubble::after {
+                display: none;
+            }
         }
 
         @media (max-width: 480px) {
+            .discord-avatar-wrap {
+                width: 80px;
+                height: 80px;
+                padding: 4px;
+            }
+
             .discord-avatar {
-                width: 85px;
-                height: 85px;
-                border-width: 4px;
+                width: 100%;
+                height: 100%;
+                border: 3px solid #2f3136;
                 margin-top: 0;
+            }
+
+            .discord-status-dot {
+                width: 18px;
+                height: 18px;
+                right: 2px;
+                bottom: 2px;
+                border-width: 3px;
+            }
+
+            .discord-status-bubble {
+                font-size: 11px;
+                max-width: 100%;
             }
         }
 
@@ -746,60 +897,73 @@
         <!-- Profile Section -->
         <div class="discord-profile">
 
-            <!-- Avatar -->
-            <img src="https://avatars.githubusercontent.com/u/70892515?v=4" alt="Profile Avatar" class="discord-avatar">
-
-            <!-- Username -->
-            <div class="discord-username">
-                Shuvransu Sekhar Sahoo<span class="discord-discriminator">#2801</span>
-                <div class="discord-verified-badge-animated" title="Verified Account">
-                    <img src="../images/badges/Verified.svg"
-                        alt="Verified" width="22" height="22" style="width: 100%; height: 100%; display: block;">
+            <!-- Avatar + Balanced Identity Column -->
+            <div class="discord-avatar-row">
+                <div class="discord-avatar-wrap">
+                    <img src="https://avatars.githubusercontent.com/u/70892515?v=4" alt="Profile Avatar" class="discord-avatar">
+                    <span class="discord-status-dot" title="Online"></span>
                 </div>
-            </div>
+                <div class="discord-identity-col">
+                    <div class="discord-status-bubble" title="Custom Status">
+                        💭 Building AI tools on Linux
+                    </div>
 
-            <!-- Badges -->
-            <div class="discord-badges">
-                <!-- Discord Nitro Badge -->
-                <div class="discord-badge" title="Discord Nitro">
-                    <img src="../images/badges/discordnitro.svg" width="22" height="22"
-                        alt="Nitro">
-                </div>
+                    <!-- Username -->
+                    <div class="discord-username">
+                        <span>Shuvransu Sekhar Sahoo</span>
+                        <span style="display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;">
+                            <span class="discord-discriminator">#2801</span>
+                            <div class="discord-verified-badge-animated" title="Verified Account">
+                                <img src="../images/badges/Verified.svg"
+                                    alt="Verified" width="22" height="22" style="width: 100%; height: 100%; display: block;">
+                            </div>
+                        </span>
+                    </div>
 
-                <!-- HypeSquad Balance Badge -->
-                <div class="discord-badge" title="HypeSquad Balance">
-                    <img src="../images/badges/hypesquadbalance.svg" width="22" height="22"
-                        alt="HypeSquad Balance">
-                </div>
+                    <!-- Badges -->
+                    <div class="discord-badges">
+                        <!-- Discord Nitro Badge -->
+                        <div class="discord-badge" title="Discord Nitro">
+                            <img src="../images/badges/discordnitro.svg" width="22" height="22"
+                                alt="Nitro">
+                        </div>
 
-                <!-- Active Developer Badge -->
-                <div class="discord-badge" title="Active Developer">
-                    <img src="../images/badges/activedeveloper.svg" width="22" height="22"
-                        alt="Active Developer">
-                </div>
+                        <!-- HypeSquad Balance Badge -->
+                        <div class="discord-badge" title="HypeSquad Balance">
+                            <img src="../images/badges/hypesquadbalance.svg" width="22" height="22"
+                                alt="HypeSquad Balance">
+                        </div>
 
-                <!-- Early Supporter Badge -->
-                <div class="discord-badge" title="Early Supporter">
-                    <img src="../images/badges/discordearlysupporter.svg" width="22" height="22"
-                        alt="Early Supporter">
-                </div>
+                        <!-- Active Developer Badge -->
+                        <div class="discord-badge" title="Active Developer">
+                            <img src="../images/badges/activedeveloper.svg" width="22" height="22"
+                                alt="Active Developer">
+                        </div>
 
-                <!-- Bug Hunter Tier 1 Badge -->
-                <div class="discord-badge" title="Discord Bug Hunter (Tier 1)">
-                    <img src="../images/badges/discordbughunter1.svg" width="22" height="22"
-                        alt="Bug Hunter">
-                </div>
+                        <!-- Early Supporter Badge -->
+                        <div class="discord-badge" title="Early Supporter">
+                            <img src="../images/badges/discordearlysupporter.svg" width="22" height="22"
+                                alt="Early Supporter">
+                        </div>
 
-                <!-- Completed a Quest Badge -->
-                <div class="discord-badge" title="Completed a Quest">
-                    <img src="../images/badges/quest.png" width="22" height="22"
-                        alt="Quest">
-                </div>
+                        <!-- Bug Hunter Tier 1 Badge -->
+                        <div class="discord-badge" title="Discord Bug Hunter (Tier 1)">
+                            <img src="../images/badges/discordbughunter1.svg" width="22" height="22"
+                                alt="Bug Hunter">
+                        </div>
 
-                <!-- Orbs Apprentice Badge -->
-                <div class="discord-badge" title="Orbs Apprentice">
-                    <img src="../images/badges/orb.svg" width="22" height="22"
-                        alt="Orbs">
+                        <!-- Completed a Quest Badge -->
+                        <div class="discord-badge" title="Completed a Quest">
+                            <img src="../images/badges/quest.png" width="22" height="22"
+                                alt="Quest">
+                        </div>
+
+                        <!-- Orbs Apprentice Badge -->
+                        <div class="discord-badge" title="Orbs Apprentice">
+                            <img src="../images/badges/orb.svg" width="22" height="22"
+                                alt="Orbs">
+                        </div>
+                    </div>
                 </div>
             </div>
 
