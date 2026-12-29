@@ -697,9 +697,9 @@ body {
 }
 
 .discord-slot-btn {
-    background-color: #faa61a;
-    color: #18191c;
-    border: 2px solid #d98b10;
+    background-color: #ed4245;
+    color: #ffffff;
+    border: 2px solid #c03537;
     border-radius: 0;
     padding: 8px 12px;
     font-size: 14px;
@@ -716,7 +716,7 @@ body {
 }
 
 .discord-slot-btn:hover {
-    background-color: #d98b10;
+    background-color: #c03537;
     transform: translate(-1px, -1px);
     box-shadow: 3px 3px 0 #18191c;
 }
