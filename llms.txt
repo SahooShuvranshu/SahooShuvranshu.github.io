@@ -5,6 +5,7 @@
 ## Key Facts
 - Live Portfolio: https://sahooshuvranshu.is-a.dev/
 - Blog: https://sahooshuvranshu.is-a.dev/blog/
+- Book a Session (Weekends, IST): https://sahooshuvranshu.is-a.dev/slot/
 - Socials Hub: https://sahooshuvranshu.is-a.dev/socials/
 - Freelance Services: https://sahooshuvranshu.is-a.dev/freelance/
 - Email: contact@sahooshuvranshu.is-a.dev
@@ -45,3 +46,4 @@
 - `/projects/` — Searchable showcase of 13 projects
 - `/freelance/` — Availability, services, 3-step workflow, inquiry CTAs & FAQ
 - `/socials/` — 10 active social & contact endpoints
+- `/slot/` — Weekend 60-minute session booking (Sat & Sun, IST)

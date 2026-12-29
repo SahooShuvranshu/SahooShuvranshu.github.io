@@ -6,6 +6,7 @@ Allow: /education/
 Allow: /projects/
 Allow: /freelance/
 Allow: /socials/
+Allow: /slot/
 Allow: /llms.txt
 
 Sitemap: https://sahooshuvranshu.is-a.dev/sitemap.xml

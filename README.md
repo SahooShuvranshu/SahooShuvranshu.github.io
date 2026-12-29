@@ -61,6 +61,7 @@ All sections use clean directory URLs with dedicated `index.html` entry points a
 | **`/freelance/`** | [`freelance/index.html`](freelance/index.html) | Availability banner, service cards with timelines, 3-step workflow, inquiry CTAs & FAQ accordion |
 | **`/socials/`** | [`socials/index.html`](socials/index.html) | Standalone Discord-style links hub (`10` active channels from [`socials/links.json`](socials/links.json)) |
 | **`/blog/`** | External repo | Technical writing & guides at [`SahooShuvranshu/blog`](https://github.com/SahooShuvranshu/blog) |
+| **`/slot/`** | External repo | Weekend 60-min session booking (IST) at [`SahooShuvranshu/slot`](https://github.com/SahooShuvranshu/slot) |
 
 > [!NOTE]
 > The previous retro Discord snapshot before the 2026 polish pass is permanently archived on branch **`backup/retro-discord`** and tag **`v1-retro-discord`**.
