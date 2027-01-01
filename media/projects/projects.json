@@ -30,7 +30,7 @@
       "status": "active",
       "year": "2026",
       "sourceCode": "https://github.com/SahooShuvranshu/KittenTTS-Studio",
-      "liveDemo": "https://sahooshuvranshu.github.io/KittenTTS-Studio",
+      "liveDemo": "https://sahooshuvranshu.is-a.dev/KittenTTS-Studio/",
       "techStack": ["Python", "KittenML", "FFmpeg", "Pytest", "HTML/CSS"]
     },
     {
@@ -41,7 +41,7 @@
       "status": "active",
       "year": "2026",
       "sourceCode": "https://github.com/SahooShuvranshu/KrishiSetu-AI",
-      "liveDemo": "",
+      "liveDemo": "https://krishi-setu-ai-seven.vercel.app",
       "techStack": ["React", "TensorFlow.js", "Keras", "OPFS", "Web Speech API"]
     },
     {
@@ -63,7 +63,7 @@
       "status": "active",
       "year": "2026",
       "sourceCode": "https://github.com/Crystal-Studio-Labs/Campus-Relay",
-      "liveDemo": "",
+      "liveDemo": "https://campus-relay-project.vercel.app/",
       "techStack": ["FastAPI", "Python", "PostgreSQL", "React", "TypeScript", "PWA"]
     },
     {
@@ -74,7 +74,7 @@
       "status": "active",
       "year": "2026",
       "sourceCode": "https://github.com/Crystal-Studio-Labs/InkMD",
-      "liveDemo": "",
+      "liveDemo": "https://ink-md.vercel.app/",
       "techStack": ["Flutter", "Dart", "Markdown", "Google Drive API"]
     },
     {
@@ -85,40 +85,29 @@
       "status": "active",
       "year": "2026",
       "sourceCode": "https://github.com/Crystal-Studio-Labs/GitCraft",
-      "liveDemo": "",
+      "liveDemo": "https://gitcraft-labs.vercel.app",
       "techStack": ["TypeScript", "GitHub API", "SVG", "Next.js"]
     },
     {
       "title": "Argus",
-      "description": "Open-source monitoring and developer engineering project built under Crystal Studio Labs.",
+      "description": "Autonomous 3-stage AI code reviewer & architecture guardian built under Crystal Studio Labs, published on the GitHub Actions Marketplace.",
       "category": "UTILITY",
-      "bannerImage": "media/projects/ai-pipeline.svg",
+      "bannerImage": "media/projects/argus.svg",
       "status": "active",
       "year": "2026",
       "sourceCode": "https://github.com/Crystal-Studio-Labs/Argus",
-      "liveDemo": "",
-      "techStack": ["Crystal Studio Labs", "Open Source"]
-    },
-    {
-      "title": "Crystal Money Manager",
-      "description": "Cross-platform personal finance app built with Flutter and Drift SQLite. Continuous monthly carry-over, Realbyte minimalist dark UI, biometric/PIN lock with FLAG_SECURE privacy mask, native Android 2x1 & 4x1 AppWidgets, and multi-sheet Excel export.",
-      "category": "UTILITY",
-      "bannerImage": "media/projects/placeholder.svg",
-      "status": "active",
-      "year": "2026",
-      "sourceCode": "https://github.com/SahooShuvranshu",
-      "liveDemo": "",
-      "techStack": ["Flutter", "Dart", "Riverpod", "Drift SQLite", "Android"]
+      "liveDemo": "https://crystal-studio-labs.github.io/Argus/",
+      "techStack": ["Node.js", "GitHub Actions", "AI Reviewer", "MIT"]
     },
     {
       "title": "KillSwitch.swf",
       "description": "60 FPS HTML5 Canvas martial arts stickman fighting game framed in classic Macromedia Flash player chrome. Features a 2-bone IK solver, 8 fighting archetypes, Web Audio synthesis, and a real-time local Gemma adaptive combat memory loop.",
       "category": "WEB_APPLICATION",
-      "bannerImage": "media/projects/ai-pipeline.svg",
+      "bannerImage": "media/projects/killswitch-swf.jpg",
       "status": "active",
       "year": "2026",
-      "sourceCode": "https://github.com/SahooShuvranshu",
-      "liveDemo": "",
+      "sourceCode": "https://github.com/SahooShuvranshu/KillSwitch.swf",
+      "liveDemo": "https://sahooshuvranshu.is-a.dev/KillSwitch.swf/",
       "techStack": ["HTML5 Canvas", "JavaScript", "Gemma LLM", "Web Audio"]
     },
     {

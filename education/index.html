@@ -745,7 +745,7 @@
             return;
         }
 
-        const jsonUrl = '../media/education/education.json?v=3';
+        const jsonUrl = '../media/education/education.json?v=4';
 
         function renderTimeline(items, container, isEducation) {
             container.innerHTML = '';
@@ -758,7 +758,7 @@
                 const statusClass = item.status || 'completed';
                 const statusText = statusClass.toUpperCase();
 
-                const logoSrc = item.logo && !item.logo.startsWith('http')
+                const logoSrc = item.logo && !item.logo.startsWith('http') && !item.logo.startsWith('../') && !item.logo.startsWith('/')
                     ? '../' + item.logo
                     : item.logo;
 
@@ -861,7 +861,7 @@
         const isUrl = (str) => {
             if (!str) return false;
             const cleanStr = str.trim();
-            return cleanStr.startsWith('http://') || cleanStr.startsWith('https://') || cleanStr.startsWith('/') || cleanStr.startsWith('media/') || cleanStr.startsWith('../media/');
+            return cleanStr.startsWith('http://') || cleanStr.startsWith('https://') || cleanStr.startsWith('/') || cleanStr.startsWith('media/') || cleanStr.startsWith('../media/') || cleanStr.startsWith('assets/') || cleanStr.startsWith('../assets/');
         };
 
         if (isUrl(bannerImage)) {

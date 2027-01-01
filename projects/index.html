@@ -119,8 +119,8 @@
     /* Retro Banner */
     .project-banner {
         width: 100%;
-        aspect-ratio: 600 / 340;
-        background: #202225;
+        aspect-ratio: 1200 / 630;
+        background: #0d0f14;
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -133,10 +133,16 @@
     .project-banner img {
         width: 100%;
         height: 100%;
-        object-fit: contain;
+        object-fit: cover;
         position: absolute;
         top: 0;
         left: 0;
+    }
+
+    .project-banner img.contain-banner {
+        object-fit: contain;
+        padding: 16px;
+        box-sizing: border-box;
     }
 
     .project-banner::after {
@@ -754,7 +760,7 @@
     let currentFilter = 'all';
     let currentQuery = '';
 
-    const jsonUrl = '../media/projects/projects.json';
+    const jsonUrl = '../media/projects/projects.json?v=2';
 
     // Embed colors mapped by category
     const categoryColors = {
@@ -838,10 +844,11 @@
 
             const fallbackGrad = `linear-gradient(135deg, ${catColor} 0%, #202225 100%)`;
 
+            const isContain = bannerSrc && (bannerSrc.includes('gitcraft.svg') || bannerSrc.includes('music-status-banner.png'));
             card.innerHTML = `
                 <div class="project-banner">
                     ${bannerSrc ? `
-                        <img src="${bannerSrc}" alt="${project.title}" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <img src="${bannerSrc}" alt="${project.title}" class="${isContain ? 'contain-banner' : ''}" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                         <div class="project-banner-fallback" style="display:none; width:100%; height:100%; align-items:center; justify-content:center; background:${fallbackGrad}; font-size:42px;">
                             ${catEmoji}
                         </div>
@@ -946,7 +953,9 @@
 
         if (bannerSrc && (bannerSrc.endsWith('.svg') || bannerSrc.endsWith('.png') || bannerSrc.endsWith('.jpg') || bannerSrc.endsWith('.jpeg') || bannerSrc.endsWith('.webp') || bannerSrc.startsWith('http'))) {
             const fallbackGrad = `linear-gradient(135deg, ${categoryColors[project.category] || '#5865f2'} 0%, #202225 100%)`;
-            bannerContent.innerHTML = `<img src="${bannerSrc}" alt="${project.title}" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.parentElement.innerHTML='<div style=\\'width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:${fallbackGrad};font-size:52px;\\'>${emoji}</div>';">`;
+            const isContain = bannerSrc.includes('gitcraft.svg') || bannerSrc.includes('music-status-banner.png');
+            const modalFit = isContain ? 'object-fit: contain; padding: 16px; box-sizing: border-box; background: #0d0f14;' : 'object-fit: cover;';
+            bannerContent.innerHTML = `<img src="${bannerSrc}" alt="${project.title}" style="width: 100%; height: 100%; ${modalFit}" onerror="this.onerror=null; this.parentElement.innerHTML='<div style=\\'width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:${fallbackGrad};font-size:52px;\\'>${emoji}</div>';">`;
         } else {
             const bgGrad = bannerSrc || `linear-gradient(135deg, ${categoryColors[project.category] || '#5865f2'} 0%, #202225 100%)`;
             bannerContent.innerHTML = `<div style="width:100%; height:100%; display:flex; align-items:center; justify-content:center; background:${bgGrad}; font-size:52px;">${emoji}</div>`;
