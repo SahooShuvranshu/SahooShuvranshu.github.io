@@ -1,59 +1,20 @@
 {
   "projects": [
     {
-      "title": "Crystal Heimdall 2.0",
-      "description": "Real-time uptime & synthetic telemetry deck built by Crystal Studio Labs. Features HTTP/TCP/SSL/cron probers, HMAC-SHA256 signed heartbeats, 6-cell TOTP login, hourly P95 latency heatmap, W3C Web Push alerts, RSS feed, and dynamic SVG badges.",
-      "category": "WEB_APPLICATION",
-      "bannerImage": "media/projects/crystal-heimdall.jpg",
+      "title": "Argus",
+      "description": "Autonomous 3-stage AI code reviewer & architecture guardian built under Crystal Studio Labs, published on the GitHub Actions Marketplace.",
+      "category": "UTILITY",
+      "bannerImage": "media/projects/argus.svg",
       "status": "active",
       "year": "2026",
-      "sourceCode": "https://github.com/Crystal-Studio-Labs/Crystal-Heimdall",
-      "liveDemo": "https://crystal-heimdall.vercel.app",
-      "techStack": ["TypeScript", "React", "Express", "Turso", "SSE", "Web Push"]
-    },
-    {
-      "title": "Music Status Banner",
-      "description": "Free, keyless, server-rendered Liquid Glassmorphism SVG music status banners for GitHub READMEs and personal websites. Supports ListenBrainz, Spotify, and Last.fm with Cover Art Archive, iTunes/Deezer fallback, dominant color extraction, and zero client JS.",
-      "category": "API_SERVICE",
-      "bannerImage": "media/projects/music-status-banner.jpg",
-      "status": "active",
-      "year": "2026",
-      "sourceCode": "https://github.com/SahooShuvranshu/Music-Status-Banner",
-      "liveDemo": "https://music-status-banner.vercel.app/about",
-      "techStack": ["Python", "Flask", "SVG", "Pillow", "Vercel", "ListenBrainz"]
-    },
-    {
-      "title": "Kitten-TTS 2 Studio",
-      "description": "Industrial local speech synthesis and zero-shot voice cloning studio powered by Kitten-TTS 2 (1.7B ternary SLM). Dynamic GPU acceleration with automatic CPU AVX2 fallback within an 8 GB RAM envelope, 24 kHz PCM WAV pipeline, and brutalist audio console.",
-      "category": "API_SERVICE",
-      "bannerImage": "media/projects/kittentts-studio.jpg",
-      "status": "active",
-      "year": "2026",
-      "sourceCode": "https://github.com/SahooShuvranshu/KittenTTS-Studio",
-      "liveDemo": "https://sahooshuvranshu.is-a.dev/KittenTTS-Studio/",
-      "techStack": ["Python", "KittenML", "FFmpeg", "Pytest", "HTML/CSS"]
-    },
-    {
-      "title": "KrishiSetu AI",
-      "description": "100% offline crop pathologist powered by quantized MobileNetV3 TensorFlow.js inference diagnosing 28 crop diseases in-browser with OPFS weight storage and multilingual Odia/Hindi/English voice UX.",
-      "category": "WEB_APPLICATION",
-      "bannerImage": "media/projects/krishisetu-ai.jpg",
-      "status": "active",
-      "year": "2026",
-      "sourceCode": "https://github.com/SahooShuvranshu/KrishiSetu-AI",
-      "liveDemo": "https://krishi-setu-ai-seven.vercel.app",
-      "techStack": ["React", "TensorFlow.js", "Keras", "OPFS", "Web Speech API"]
-    },
-    {
-      "title": "UniRoll",
-      "description": "Zero-build, offline-first universal attendance register PWA by Crystal Studio Labs. Features flexible roll ranges, Black/White/Auto themes, Ctrl+K command palette, multi-class presets, daily history, shareable ?cfg= links, and local PNG/PDF exports.",
-      "category": "WEB_APPLICATION",
-      "bannerImage": "media/projects/uniroll.jpg",
-      "status": "active",
-      "year": "2026",
-      "sourceCode": "https://github.com/Crystal-Studio-Labs/UniRoll",
-      "liveDemo": "https://uniroll.vercel.app/",
-      "techStack": ["JavaScript", "PWA", "Service Worker", "CSS3", "Vercel"]
+      "sourceCode": "https://github.com/Crystal-Studio-Labs/Argus",
+      "liveDemo": "https://crystal-studio-labs.github.io/Argus/",
+      "techStack": [
+        "Node.js",
+        "GitHub Actions",
+        "AI Reviewer",
+        "MIT"
+      ]
     },
     {
       "title": "Campus Relay",
@@ -64,18 +25,32 @@
       "year": "2026",
       "sourceCode": "https://github.com/Crystal-Studio-Labs/Campus-Relay",
       "liveDemo": "https://campus-relay-project.vercel.app/",
-      "techStack": ["FastAPI", "Python", "PostgreSQL", "React", "TypeScript", "PWA"]
+      "techStack": [
+        "FastAPI",
+        "Python",
+        "PostgreSQL",
+        "React",
+        "TypeScript",
+        "PWA"
+      ]
     },
     {
-      "title": "InkMD",
-      "description": "Cross-platform Markdown note-taking studio by Crystal Studio Labs with offline-first local vault storage, clean distraction-free editor, and Google Drive background sync.",
-      "category": "UTILITY",
-      "bannerImage": "media/projects/inkmd.jpg",
+      "title": "Crystal Heimdall 2.0",
+      "description": "Real-time uptime & synthetic telemetry deck built by Crystal Studio Labs. Features HTTP/TCP/SSL/cron probers, HMAC-SHA256 signed heartbeats, 6-cell TOTP login, hourly P95 latency heatmap, W3C Web Push alerts, RSS feed, and dynamic SVG badges.",
+      "category": "WEB_APPLICATION",
+      "bannerImage": "media/projects/crystal-heimdall.jpg",
       "status": "active",
       "year": "2026",
-      "sourceCode": "https://github.com/Crystal-Studio-Labs/InkMD",
-      "liveDemo": "https://ink-md.vercel.app/",
-      "techStack": ["Flutter", "Dart", "Markdown", "Google Drive API"]
+      "sourceCode": "https://github.com/Crystal-Studio-Labs/Crystal-Heimdall",
+      "liveDemo": "https://crystal-heimdall.vercel.app",
+      "techStack": [
+        "TypeScript",
+        "React",
+        "Express",
+        "Turso",
+        "SSE",
+        "Web Push"
+      ]
     },
     {
       "title": "GitCraft",
@@ -86,18 +61,28 @@
       "year": "2026",
       "sourceCode": "https://github.com/Crystal-Studio-Labs/GitCraft",
       "liveDemo": "https://gitcraft-labs.vercel.app",
-      "techStack": ["TypeScript", "GitHub API", "SVG", "Next.js"]
+      "techStack": [
+        "TypeScript",
+        "GitHub API",
+        "SVG",
+        "Next.js"
+      ]
     },
     {
-      "title": "Argus",
-      "description": "Autonomous 3-stage AI code reviewer & architecture guardian built under Crystal Studio Labs, published on the GitHub Actions Marketplace.",
+      "title": "InkMD",
+      "description": "Cross-platform Markdown note-taking studio by Crystal Studio Labs with offline-first local vault storage, clean distraction-free editor, and Google Drive background sync.",
       "category": "UTILITY",
-      "bannerImage": "media/projects/argus.svg",
+      "bannerImage": "media/projects/inkmd.jpg",
       "status": "active",
       "year": "2026",
-      "sourceCode": "https://github.com/Crystal-Studio-Labs/Argus",
-      "liveDemo": "https://crystal-studio-labs.github.io/Argus/",
-      "techStack": ["Node.js", "GitHub Actions", "AI Reviewer", "MIT"]
+      "sourceCode": "https://github.com/Crystal-Studio-Labs/InkMD",
+      "liveDemo": "https://ink-md.vercel.app/",
+      "techStack": [
+        "Flutter",
+        "Dart",
+        "Markdown",
+        "Google Drive API"
+      ]
     },
     {
       "title": "KillSwitch.swf",
@@ -108,18 +93,64 @@
       "year": "2026",
       "sourceCode": "https://github.com/SahooShuvranshu/KillSwitch.swf",
       "liveDemo": "https://sahooshuvranshu.is-a.dev/KillSwitch.swf/",
-      "techStack": ["HTML5 Canvas", "JavaScript", "Gemma LLM", "Web Audio"]
+      "techStack": [
+        "HTML5 Canvas",
+        "JavaScript",
+        "Gemma LLM",
+        "Web Audio"
+      ]
     },
     {
-      "title": "Youth Times",
-      "description": "Youth Times is a student-led online newspaper platform that empowers young writers to share campus stories, opinions, and news. Built with Flask, HTML/CSS, and flexible database support.",
-      "category": "WEB_APPLICATION",
-      "bannerImage": "media/projects/youth-times.svg",
+      "title": "Kitten-TTS 2 Studio",
+      "description": "Industrial local speech synthesis and zero-shot voice cloning studio powered by Kitten-TTS 2 (1.7B ternary SLM). Dynamic GPU acceleration with automatic CPU AVX2 fallback within an 8 GB RAM envelope, 24 kHz PCM WAV pipeline, and brutalist audio console.",
+      "category": "API_SERVICE",
+      "bannerImage": "media/projects/kittentts-studio.jpg",
       "status": "active",
-      "year": "2024",
-      "sourceCode": "https://github.com/SahooShuvranshu/Youth-Times-Website",
-      "liveDemo": "https://youthtimes.social",
-      "techStack": ["Flask", "HTML/CSS", "Python", "Database"]
+      "year": "2026",
+      "sourceCode": "https://github.com/SahooShuvranshu/KittenTTS-Studio",
+      "liveDemo": "https://sahooshuvranshu.is-a.dev/KittenTTS-Studio/",
+      "techStack": [
+        "Python",
+        "KittenML",
+        "FFmpeg",
+        "Pytest",
+        "HTML/CSS"
+      ]
+    },
+    {
+      "title": "KrishiSetu AI",
+      "description": "100% offline crop pathologist powered by quantized MobileNetV3 TensorFlow.js inference diagnosing 28 crop diseases in-browser with OPFS weight storage and multilingual Odia/Hindi/English voice UX.",
+      "category": "WEB_APPLICATION",
+      "bannerImage": "media/projects/krishisetu-ai.jpg",
+      "status": "active",
+      "year": "2026",
+      "sourceCode": "https://github.com/SahooShuvranshu/KrishiSetu-AI",
+      "liveDemo": "https://krishi-setu-ai-seven.vercel.app",
+      "techStack": [
+        "React",
+        "TensorFlow.js",
+        "Keras",
+        "OPFS",
+        "Web Speech API"
+      ]
+    },
+    {
+      "title": "Music Status Banner",
+      "description": "Free, keyless, server-rendered Liquid Glassmorphism SVG music status banners for GitHub READMEs and personal websites. Supports ListenBrainz, Spotify, and Last.fm with Cover Art Archive, iTunes/Deezer fallback, dominant color extraction, and zero client JS.",
+      "category": "API_SERVICE",
+      "bannerImage": "media/projects/music-status-banner.jpg",
+      "status": "active",
+      "year": "2026",
+      "sourceCode": "https://github.com/SahooShuvranshu/Music-Status-Banner",
+      "liveDemo": "https://music-status-banner.vercel.app/about",
+      "techStack": [
+        "Python",
+        "Flask",
+        "SVG",
+        "Pillow",
+        "Vercel",
+        "ListenBrainz"
+      ]
     },
     {
       "title": "Spotify Refresh Token Generator",
@@ -130,7 +161,45 @@
       "year": "2024",
       "sourceCode": "https://github.com/SahooShuvranshu/Spotify-Refresh-Token-Generator",
       "liveDemo": "https://spotify-refresh-token-generator.onrender.com/",
-      "techStack": ["Python", "Flask", "OAuth", "Spotify API"]
+      "techStack": [
+        "Python",
+        "Flask",
+        "OAuth",
+        "Spotify API"
+      ]
+    },
+    {
+      "title": "UniRoll",
+      "description": "Zero-build, offline-first universal attendance register PWA by Crystal Studio Labs. Features flexible roll ranges, Black/White/Auto themes, Ctrl+K command palette, multi-class presets, daily history, shareable ?cfg= links, and local PNG/PDF exports.",
+      "category": "WEB_APPLICATION",
+      "bannerImage": "media/projects/uniroll.jpg",
+      "status": "active",
+      "year": "2026",
+      "sourceCode": "https://github.com/Crystal-Studio-Labs/UniRoll",
+      "liveDemo": "https://uniroll.vercel.app/",
+      "techStack": [
+        "JavaScript",
+        "PWA",
+        "Service Worker",
+        "CSS3",
+        "Vercel"
+      ]
+    },
+    {
+      "title": "Youth Times",
+      "description": "Youth Times is a student-led online newspaper platform that empowers young writers to share campus stories, opinions, and news. Built with Flask, HTML/CSS, and flexible database support.",
+      "category": "WEB_APPLICATION",
+      "bannerImage": "media/projects/youth-times.svg",
+      "status": "active",
+      "year": "2024",
+      "sourceCode": "https://github.com/SahooShuvranshu/Youth-Times-Website",
+      "liveDemo": "https://youthtimes.social",
+      "techStack": [
+        "Flask",
+        "HTML/CSS",
+        "Python",
+        "Database"
+      ]
     }
   ]
 }
